@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.badarudin10.twa",
+      "sha256_cert_fingerprints": [
+        "BD:0E:91:FF:93:B5:BA:23:48:3F:24:E4:74:01:0C:6F:30:12:0A:E1:69:B4:40:73:9B:48:AE:E0:2D:D0:88:B5"
+      ]
+    }
+  }
+]
